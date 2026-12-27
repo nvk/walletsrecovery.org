@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.0",
-    "last_updated": "2026-06-09",
+    "last_updated": "2026-12-26",
     "last_reviewed": "2026-06-02"
   },
   "icons": [
@@ -1517,6 +1517,36 @@
           },
           "availability": "current",
           "last_verified": "2026-06-09"
+        },
+        {
+          "status": "⚠️👁⑂🧐",
+          "name": "Flick Wallet",
+          "url": "https://flickwallet.app/",
+          "derivation": {
+            "bip44": false,
+            "bip49": false,
+            "bip84": true,
+            "bip48": false,
+            "bip86": false,
+            "brd": false,
+            "custom": null
+          },
+          "output_descriptor": "No",
+          "bip39_pass": "No",
+          "wif_support": "No",
+          "bip174_psbt": "No",
+          "notes": {
+            "external_recovery_documented": false,
+            "links": [
+              "https://github.com/xianwen/flickwallet",
+              "https://github.com/xianwen/flickwallet/blob/main/rust/core/src/btc/xpub.rs",
+              "https://github.com/xianwen/flickwallet/blob/main/rust/core/src/btc/address.rs",
+              "https://github.com/xianwen/flickwallet/blob/main/rust/core/src/mnemonic.rs"
+            ],
+            "text": "Native Android self-custody wallet. Bitcoin uses a BIP39 mnemonic (12 or 24 words) and BIP84 native SegWit, account path m/84'/0'/0', Bech32 P2WPKH (bc1q). No BIP39 passphrase. Gap limit 20 on both the receive and change chains. The app shows one receive address, m/84'/0'/0'/0/0, and sends change to the internal chain m/84'/0'/0'/1/n. No output descriptors, PSBT, or WIF. There is no dedicated public recovery guide; the derivation is in the public source. Default Bitcoin servers are mempool.space, with blockstream.info as fallback; a user-owned Electrum server can be set instead."
+          },
+          "availability": "current",
+          "last_verified": "2026-12-26"
         }
       ]
     },
